@@ -1,6 +1,22 @@
 {
   "rewrites": [
     {
+      "source": "/games",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/games/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/games/cinema-peru-cheppu",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/games/cinema-peru-cheppu/",
+      "destination": "/index.html"
+    },
+    {
       "source": "/pc",
       "destination": "/index.html"
     },

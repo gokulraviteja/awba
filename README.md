@@ -1,5 +1,15 @@
 # Awba
 
+## Telugu games MVP
+
+The homepage is now a mobile-friendly game catalog. **Cinema Peru Cheppu** is playable at `/games/cinema-peru-cheppu`; **Player Evaru** is listed as coming soon. The movie game uses the existing 20-film collection, five-clue scoring, daily puzzles that reset at midnight IST, practice rounds, browser-local progress, spoiler-free result sharing, and light/dark themes. Search stays closed when empty and shows at most five matching titles after typing.
+
+Game content and rules live in `src/games/`. No backend database migration is needed for this MVP. Daily answers rotate through the starter collection; expanding and reviewing it is a later content task. Progress is specific to the current origin and browser.
+
+Run `npm run test:games` for game-rule and collection checks, and `npm run test:e2e -- tests/e2e/games.spec.js` for browser coverage. The existing AI catalog is still available at `/#/latest`, and `/pc`, `/pc/guide`, and `/diwali` retain their routes. Vercel rewrites support direct loading and refresh of the new game URL.
+
+## Existing platform modules
+
 Awba is a developer-stack platform in progress. Its first module is a normalized catalog of AI models, publishers, serving routes, prices, capabilities, and benchmark results.
 
 This repository contains the Awba web application and MCP protocol adapter:
